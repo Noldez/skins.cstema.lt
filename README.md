@@ -1,22 +1,49 @@
-# CS TEMA Skinai 3D
+<a href="https://skins.cstema.lt"><img src="media/hero.jpg" alt="CS TEMA Skinai 3D: every CS2 skin in 3D, right in your browser" width="100%"></a>
 
-**Every CS2 skin in 3D, right in your browser: [skins.cstema.lt](https://skins.cstema.lt)**
+<p align="center">
+  <a href="https://skins.cstema.lt"><b>Open skins.cstema.lt</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://skins.cstema.lt/api"><b>Embed API</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://discord.gg/MRvcJgZWuN"><b>Discord</b></a>
+</p>
 
-Free, nothing to download, no Steam login.
+<p align="center">
+  Every gun, knife and pair of gloves, plus agents, stickers, charms, pins and patches.<br>
+  Free, nothing to download, no Steam login.
+</p>
 
-## What you can do
+<br>
 
-- **Look at any skin up close.** Every gun, knife and pair of gloves, plus agents, stickers, charms, pins and patches. Turn it, zoom in, look at the other side.
-- **Real float and pattern.** Set the float and the pattern seed (1-1000) and the wear and pattern change the way they do in game.
-- **Paste an inspect link.** The float, pattern, stickers and charm come with it.
-- **Stickers and charms on the gun**, where they sit on that weapon.
-- **Agents** with their patches, and the gloves and weapon you give them.
+## Every skin, the way it looks in game
+
+Pick a skin, set its float and pattern seed, and turn it around. The wear and the pattern change the way they do in CS2, from a factory new shine to a battle-scarred finish.
+
+<a href="https://skins.cstema.lt"><img src="media/ak-redline.jpg" alt="AK-47 | Redline in 3D" width="100%"></a>
+
+## Stickers and charms where they really sit
+
+Paste an inspect link and the float, pattern, stickers and charm come with it. Stickers sit in the weapon's own sticker spots, and the charm hangs where it does in game.
+
+<a href="https://skins.cstema.lt"><img src="media/stickers-charms.jpg" alt="Five-SeveN | Hybrid with stickers, and the Titeenium AWP charm" width="100%"></a>
+
+## Agents and the whole loadout
+
+Agents come with their patches, and you can hand them the gloves and the weapon you want. Seven lighting setups, from studio to neon.
+
+<a href="https://skins.cstema.lt"><img src="media/skin-page.jpg" alt="The skin page: 1st Lieutenant Farlow with an AWP | Dragon Lore in the loadout" width="100%"></a>
+
+## And also
+
 - **The inspect animation**, and first person view on knives.
-- **Share it.** A short link to exactly what you are looking at, or an image card to post.
+- **Front and back**: flip any item to see its other side.
+- **Share links**: a short link to exactly what you are looking at, or an image card to post.
+
+<br>
 
 ## Put it on your own site
 
-The 3D view is a free embed: one `iframe`, and the URL says what to show.
+The 3D view is a free embed. One `iframe`, and the URL says what to show:
 
 ```html
 <iframe
@@ -24,16 +51,20 @@ The 3D view is a free embed: one `iframe`, and the URL says what to show.
   width="960" height="540" style="border:0" allow="fullscreen"></iframe>
 ```
 
-You can change the float, pattern, view and more with `postMessage`, without reloading. Every option and message is listed on the API page, which also has a live playground: **[skins.cstema.lt/api](https://skins.cstema.lt/api)**.
+Change the float, pattern, view and more with `postMessage`, without reloading. Every option and message is on the API page, with a live playground to try them: **[skins.cstema.lt/api](https://skins.cstema.lt/api)**.
 
 Any site can use it for free. A small CS TEMA SKINAI 3D mark sits in the corner of the view and on pictures taken through the API.
+
+<br>
 
 ## Who made it
 
 [CS TEMA](https://cstema.lt) runs Lithuanian CS2 community servers. Come say hi on [Discord](https://discord.gg/MRvcJgZWuN).
 
-This repository is the project's public page and holds no source code.
+This repository is the project's public page. It holds no source code.
 
----
+<br>
 
-**LT:** Visi CS2 skinai 3D tiesiog naršyklėje: ginklai, peiliai, pirštinės, agentai, lipdukai ir pakabukai su tikru float ir raštu. Nemokamai, be atsisiuntimų: [skins.cstema.lt](https://skins.cstema.lt).
+<p align="center">
+  <sub><b>LT:</b> visi CS2 skinai 3D tiesiog naršyklėje: ginklai, peiliai, pirštinės, agentai, lipdukai ir pakabukai su tikru float ir raštu. Nemokamai, be atsisiuntimų: <a href="https://skins.cstema.lt">skins.cstema.lt</a></sub>
+</p>

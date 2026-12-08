@@ -13,13 +13,15 @@
   Free, nothing to download, no Steam login.
 </p>
 
+<a href="https://skins.cstema.lt"><img src="media/knife-gloves.webp" alt="Karambit | Fade and Sport Gloves | Vice turning in 3D" width="100%"></a>
+
 <br>
 
 ## Every skin, the way it looks in game
 
 Pick a skin, set its float and pattern seed, and turn it around. The wear and the pattern change the way they do in CS2, from a factory new shine to a battle-scarred finish.
 
-<a href="https://skins.cstema.lt"><img src="media/ak-redline.jpg" alt="AK-47 | Redline in 3D" width="100%"></a>
+<a href="https://skins.cstema.lt"><img src="media/guns.webp" alt="AK-47 | Fire Serpent and AWP | Dragon Lore turning in 3D" width="100%"></a>
 
 ## Stickers and charms where they really sit
 
